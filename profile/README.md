@@ -20,10 +20,10 @@ A hosting platform by <a href="https://esimpson.org/">ESIMPSON</a></p>
 
 ## Infrastructure as code
 
-| Integration | Use it to | Examples |
-| :--- | :--- | :--- |
-| **[Terraform](https://github.com/pirs-host/terraform-provider-pirs)** | Provision servers, register SSH keys and define firewall rules. | [HCL](https://github.com/pirs-host/terraform-provider-pirs/tree/main/examples/complete) |
-| **[Ansible](https://github.com/pirs-host/ansible-collection-cloud)** | Discover hosts by tag, region or project and run playbooks against them. | [YAML](https://github.com/pirs-host/ansible-collection-cloud/tree/main/examples) |
+| Tool | Use it to |
+| :--- | :--- |
+| **[Terraform](https://github.com/pirs-host/terraform-provider-pirs)** | Provision servers, register SSH keys and manage firewall rules. [HCL example](https://github.com/pirs-host/terraform-provider-pirs/tree/main/examples/complete) |
+| **[Ansible](https://github.com/pirs-host/ansible-collection-cloud)** | Group hosts by region, project or tag and run playbooks against them. [YAML examples](https://github.com/pirs-host/ansible-collection-cloud/tree/main/examples) |
 
 ### List running servers with Ansible
 
@@ -34,9 +34,10 @@ plugin: pirs.cloud.pirs
 only_running: true
 ```
 
-### Network tools
+## Network tools and DNS
 
-[PIRS Check](https://pirs.host/check/) tests whether a site, server or port is reachable from mobile carriers and broadband providers across Russia.
+- **[PIRS Check](https://pirs.host/check/)** tests whether a site, server or port is reachable from mobile and fixed networks across Russia.
+- Our **[Domain Connect template](https://github.com/Domain-Connect/Templates/blob/master/pirs.host.email.json)** defines the DKIM, SPF and DMARC records for [PIRS Email](https://pirs.host/developers/mail/).
 
 ---
 
